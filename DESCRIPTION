@@ -17,7 +17,7 @@ Imports:
     stringdist,
     stringr,
     xml2
-URL: https://github.com/basm92/clio
+URL: https://github.com/basm92/clio, https://basm92.github.io/clio/
 BugReports: https://github.com/basm92/clio/issues
 Suggests: 
     knitr,
