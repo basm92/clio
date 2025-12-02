@@ -1,0 +1,11 @@
+Package: clio
+Title: Extract Data From Clio-Infra Website
+Version: 0.1.0
+Authors@R: 
+    person("Bas", "Machielsen", , "basmachielsen@live.nl", role = c("aut", "cre"))
+Description: The package allows the user to easily extract data from the clio-infra.eu website, as well as search an navigate for countries and variables.
+License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
+    license
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
