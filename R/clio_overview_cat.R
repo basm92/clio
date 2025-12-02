@@ -8,6 +8,9 @@
 #' on clio-infra. With a category as one of its arguments, it returns the names, from, to and obs of
 #' all variables within that category.
 #' @importFrom magrittr "%>%"
+#' @import stringdist
+#' @import rvest
+#' @import xml2
 #' @export
 #' @examples
 #' clio_overview_cat("finanz")

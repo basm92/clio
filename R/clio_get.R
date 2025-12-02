@@ -14,7 +14,11 @@
 #' @param mergetype Defaults to full_join. Can be set to inner_join, outer_join, left_join, etc.
 #'
 #' @importFrom magrittr "%>%"
+#' @importFrom utils "download.file"
 #' @import dplyr
+#' @import stringdist
+#' @import purrr
+#' @import readxl
 #' @seealso [Clio::clio_get_cat()] if you want to extract data by categories instead of by variables.
 #' @export
 #' @examples
@@ -27,14 +31,14 @@
 #' clio_get(c("Zinc production", "Gold production"),
 #' from = 1800, to = 1920,
 #' countries = c("Botswana", "Zimbabwe",
-#'              mergetype = inner_join))
+#'              mergetype = dplyr::inner_join))
 
 clio_get <- function(variables,
                      countries,
                      from,
                      to,
                      list = FALSE,
-                     mergetype = full_join) {
+                     mergetype = dplyr::full_join) {
 
   if(missing(variables)) {
     stop("No valid variables selected")
@@ -63,7 +67,7 @@ clio_get <- function(variables,
 
   for(i in 1:length(query)) {
     temp <- tempfile()
-    download.file(
+    utils::download.file(
           url = paste("https://clio-infra.eu/data/",
                       stringr::str_replace_all(query[i], " ", ""),
                       "_Compact.xlsx",

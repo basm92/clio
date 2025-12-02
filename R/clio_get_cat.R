@@ -8,18 +8,21 @@
 #' @return A data.frame (or list) consisting of all the variables within a certain category
 #' @seealso [Clio::clio_get()] Arguments other than category are passed to this function.
 #' @importFrom magrittr "%>%"
+#' @import dplyr
 #' @export
 #' @examples
 #'
-#' clio_get_cat("finanz", list = F, from = 1800, to = 1900)
+#' clio_get_cat("finanz", list = FALSE, from = 1800, to = 1900)
 #'
 #' clio_get_cat(c("agriculture", "environment"),
 #' countries = "Netherlands",
-#' mergetype = inner_join, from = 1850, to = 1900)
+#' mergetype = dplyr::inner_join, from = 1850, to = 1900)
 
-#' clio_get_cat("Produzioni", from = 1700, list = F, mergetype = inner_join)
+#' clio_get_cat("Produzioni", from = 1700, list = FALSE, mergetype = dplyr::inner_join)
 #'
-#' clio_get(c("Tin Production", "income inequality"), from = 1800, countries = c("Netherlands", "Russia"))
+#' clio_get(c("Tin Production", "income inequality"), 
+#'  from = 1800, 
+#'  countries = c("Netherlands", "Russia"))
 #'
 #' clio_get_cat("labor relation")
 

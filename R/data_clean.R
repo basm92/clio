@@ -3,9 +3,10 @@
 #' Not to be used seperately. Executes a few tidyverse commands
 #' to quickly and efficiently clean the data for user convenience.
 #'
+#' @param x A data.frame
 #' @return A data.frame, but for internal use only.
 #' @importFrom magrittr "%>%"
-#' @export
+#' @import stringr
 #'
 #'
 data_clean <- function(x) {

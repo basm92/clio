@@ -6,6 +6,9 @@
 #' @return A data.frame with the variable names, from, to and number of observations (obs)
 #' @seealso [Clio::clio_overview_cat()]
 #' @importFrom magrittr "%>%"
+#' @import stringr
+#' @import rvest
+#' @import xml2
 #' @export
 #' @examples
 #' clio_overview()
@@ -27,11 +30,4 @@ clio_overview <- function() {
 
   variables
 }
-
-
-
-
-
-
-
 
