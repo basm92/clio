@@ -19,3 +19,7 @@ Imports:
     xml2
 URL: https://github.com/basm92/clio
 BugReports: https://github.com/basm92/clio/issues
+Suggests: 
+    knitr,
+    rmarkdown
+VignetteBuilder: knitr

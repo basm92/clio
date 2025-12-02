@@ -16,10 +16,11 @@ install_github("basm92/clio")
 
 ## Example
 
-This is a basic example which shows you how to solve a common problem:
+This is a basic example of how `clio` works:
 
 ``` r
 library(clio)
 clio_get("inflation", countries="Netherlands")
 ```
 
+For more examples, please see the Getting Started vignette.

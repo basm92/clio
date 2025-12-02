@@ -27,7 +27,7 @@ clio_get(
 \item{mergetype}{Defaults to full_join. Can be set to inner_join, outer_join, left_join, etc.}
 }
 \value{
-a data.frame containing the required variables,
+A data.frame containing the required variables,
 countries and years specified by the user.
 }
 \description{

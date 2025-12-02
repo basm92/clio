@@ -4,7 +4,7 @@
 #' and returns a data.frame containing the required variables,
 #' countries and years specified by the user.
 #'
-#' @return a data.frame containing the required variables,
+#' @return A data.frame containing the required variables,
 #'    countries and years specified by the user.
 #' @param variables The variables you want to obtain (provided to you by [Clio::clio_overview()])
 #' @param countries If left empty, all countries.
